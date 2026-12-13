@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 216 108'%3E%3Crect width='216' height='108' fill='%230B0B0F'/%3E%3Cg fill='none' stroke='%23FF2E4D' stroke-width='13' stroke-linejoin='round'%3E%3Crect x='10.5' y='8.5' width='47' height='41' rx='20.5'/%3E%3Crect x='10.5' y='49.5' width='47' height='50' rx='23.5'/%3E%3Crect x='84.5' y='8.5' width='47' height='41' rx='20.5'/%3E%3Crect x='84.5' y='49.5' width='47' height='50' rx='23.5'/%3E%3Crect x='158.5' y='8.5' width='47' height='41' rx='20.5'/%3E%3Crect x='158.5' y='49.5' width='47' height='50' rx='23.5'/%3E%3C/g%3E%3C/svg%3E">
   <title>888streaming · Live streaming services in Sydney</title>
-  <meta name="description" content="888streaming is a Sydney live streaming crew. Multi-camera live streams for events, conferences, weddings, funerals, churches, sport and launches. Fixed quotes, backup internet, broadcast-quality.">
+  <meta name="description" content="888streaming is a Sydney live streaming crew. Multi-camera live streams for events, conferences, weddings, churches, sport and launches. Fixed quotes, backup internet, broadcast-quality.">
   <meta property="og:title" content="888streaming · Live streaming services in Sydney">
-  <meta property="og:description" content="Multi-camera live streaming for events, conferences, weddings, funerals and sport across Sydney.">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"888streaming","description":"Live streaming services in Sydney: multi-camera event, conference, wedding, funeral, church and sport live streams.","areaServed":{"@type":"City","name":"Sydney"},"address":{"@type":"PostalAddress","addressLocality":"Sydney","addressRegion":"NSW","addressCountry":"AU"}}</script>
+  <meta property="og:description" content="Multi-camera live streaming for events, conferences, weddings and sport across Sydney.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"888streaming","description":"Live streaming services in Sydney: multi-camera event, conference, wedding, church and sport live streams.","areaServed":{"@type":"City","name":"Sydney"},"address":{"@type":"PostalAddress","addressLocality":"Sydney","addressRegion":"NSW","addressCountry":"AU"}}</script>
 
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap">
   <style>
@@ -44,7 +44,7 @@
     .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(800px 500px at 80% 30%, rgba(255,46,77,.22), transparent 60%), radial-gradient(700px 500px at 10% 90%, rgba(124,92,255,.18), transparent 60%); pointer-events: none; }
     .hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; }
     .monitor { position: relative; border-radius: 18px; background: var(--panel); border: 1px solid var(--line); padding: 14px; box-shadow: 0 60px 120px -40px rgba(0,0,0,.9), 0 0 0 1px rgba(255,46,77,.12); transform: perspective(1400px) rotateY(-8deg) rotateX(3deg); transition: transform .3s ease-out; }
-    .screen { position: relative; aspect-ratio: 16/10; border-radius: 10px; overflow: hidden; background: linear-gradient(135deg, #2A1530, #101024 60%, #1B0E14); }
+    .screen { position: relative; aspect-ratio: 16/10; border-radius: 10px; overflow: hidden; background: #000; }
     .stage-light { position: absolute; top: -20%; width: 40%; height: 140%; background: linear-gradient(180deg, rgba(255,255,255,.22), transparent 70%); filter: blur(6px); transform-origin: top center; animation: sweep 6s ease-in-out infinite alternate; }
     .stage-light.l2 { left: 55%; animation-delay: -3s; background: linear-gradient(180deg, rgba(255,46,77,.3), transparent 70%); }
     @keyframes sweep { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
@@ -63,6 +63,12 @@
     .bars i:nth-child(2) { animation-delay: -.3s; } .bars i:nth-child(3) { animation-delay: -.6s; } .bars i:nth-child(4) { animation-delay: -.15s; }
     @keyframes eq { 0%,100% { height: 4px; } 50% { height: 16px; } }
 
+    .logos { position: absolute; inset: 0; display: grid; place-items: center; }
+    .logo-slide { grid-area: 1/1; display: flex; flex-direction: column; align-items: center; gap: 16px; opacity: 0; transform: translateX(40px) scale(.9); animation: slide 10s infinite; }
+    .logo-slide span { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 26px; text-transform: uppercase; letter-spacing: .04em; color: #fff; }
+    .logo-slide:nth-child(2) { animation-delay: 2.5s; } .logo-slide:nth-child(3) { animation-delay: 5s; } .logo-slide:nth-child(4) { animation-delay: 7.5s; }
+    @keyframes slide { 0% { opacity: 0; transform: translateX(40px) scale(.9); } 5%,22% { opacity: 1; transform: none; } 27%,100% { opacity: 0; transform: translateX(-40px) scale(.9); } }
+    @media (max-width: 600px) { .logo-slide svg { width: 64px; height: 64px; } .logo-slide span { font-size: 20px; } }
     /* platforms marquee */
     .marquee { overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #0F0F15; }
     .track { display: flex; gap: 56px; width: max-content; padding: 22px 0 22px 56px; animation: marquee 30s linear infinite; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 24px; text-transform: uppercase; color: #6F6E7E; letter-spacing: .04em; }
@@ -129,7 +135,8 @@
     @media (prefers-reduced-motion: reduce) {
       .reveal, .fade-up { opacity: 1; transform: none; animation: none; transition: none; }
       .w > span { transform: none; animation: none; }
-      .track, .stage-light, .rec i, .bars i, .chat p { animation: none; opacity: 1; transform: none; }
+      .track, .stage-light, .logo-slide, .rec i, .bars i, .chat p { animation: none; opacity: 1; transform: none; }
+      .logo-slide:not(:first-child) { display: none; }
     }
   </style>
 </head>
@@ -165,7 +172,7 @@
     <div style="display: flex; flex-direction: column; gap: 30px; position: relative; z-index: 2;">
       <div class="eyebrow fade-up">Live streaming services · Sydney</div>
       <h1 class="display h1" aria-label="Your event. Live. Everywhere."><span class="w" style="--i:0"><span>Your</span></span> <span class="w" style="--i:1"><span>event.</span></span> <span class="w" style="--i:2"><span class="grad">Live.</span></span> <span class="w" style="--i:3"><span>Everywhere.</span></span></h1>
-      <p class="lead fade-up" style="max-width: 540px; animation-delay: .7s;">888streaming is a Sydney live streaming crew. Multi-camera, broadcast-quality streams for conferences, weddings, funerals, churches, sport and launches. Sent to YouTube, Facebook, Zoom or your own private link, with backup internet so the stream stays up.</p>
+      <p class="lead fade-up" style="max-width: 540px; animation-delay: .7s;">888streaming is a Sydney live streaming crew. Multi-camera, broadcast-quality streams for conferences, weddings, churches, sport and launches. Sent to YouTube, Facebook, Zoom or your own private link, with backup internet so the stream stays up.</p>
       <div class="hero-cta fade-up" style="display: flex; gap: 14px; align-items: center; animation-delay: .9s;">
         <a class="btn btn-r" href="#quote"><span class="rec" style="height: 20px; padding: 0 6px; font-size: 12px; background: rgba(255,255,255,.2);"><i></i>LIVE</span>Get a fixed quote</a>
         <a class="btn btn-o" href="#">Call [YOUR PHONE]</a>
@@ -175,14 +182,12 @@
     <div class="fade-up" style="animation-delay: .4s; position: relative;">
       <div class="monitor" id="tilt">
         <div class="screen">
-          <div class="stage-light" style="left: 10%;"></div>
-          <div class="stage-light l2"></div>
-          <svg class="speaker" viewBox="0 0 200 220" aria-hidden="true">
-            <rect x="40" y="150" width="120" height="70" rx="6" fill="#0B0B0F"/>
-            <rect x="92" y="120" width="5" height="40" fill="#333"/>
-            <circle cx="100" cy="62" r="26" fill="#1B1B24"/>
-            <path d="M52 150 C52 108 72 94 100 94 C128 94 148 108 148 150 Z" fill="#1B1B24"/>
-          </svg>
+          <div class="logos" aria-label="Streaming to Facebook, LinkedIn, YouTube and Instagram">
+            <div class="logo-slide"><svg viewBox="0 0 24 24" width="96" height="96"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path d="M13.4 19.5v-6.1h2.1l.3-2.4h-2.4V9.5c0-.7.2-1.2 1.2-1.2h1.3V6.2c-.2 0-1-.1-1.9-.1-1.9 0-3.2 1.2-3.2 3.3V11H8.7v2.4h2.1v6.1z" fill="#fff"/></svg><span>Facebook Live</span></div>
+            <div class="logo-slide"><svg viewBox="0 0 24 24" width="96" height="96"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path d="M5.3 9.4h2.6V18H5.3zM6.6 5.2a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM9.6 9.4h2.5v1.2c.4-.7 1.2-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V18h-2.6v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V18H9.6z" fill="#fff"/></svg><span>LinkedIn Live</span></div>
+            <div class="logo-slide"><svg viewBox="0 0 24 24" width="96" height="96"><rect x="0" y="4" width="24" height="16.5" rx="4.5" fill="#FF0000"/><path d="M9.6 8.6v7.3l6.3-3.65z" fill="#fff"/></svg><span>YouTube Live</span></div>
+            <div class="logo-slide"><svg viewBox="0 0 24 24" width="96" height="96"><defs><radialGradient id="ig" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#ig)"/><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.3" cy="7.7" r="1" fill="#fff"/></svg><span>Instagram Live</span></div>
+          </div>
           <div class="hud">
             <span class="rec"><i></i>LIVE</span>
             <span class="viewers" id="viewers">👁 1,284 watching</span>
@@ -226,7 +231,6 @@
     <div class="cards">
       <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg></div><div class="display" style="font-size: 28px;">Conferences and corporate</div><p>Keynotes, AGMs, town halls and hybrid events with slides, lower thirds and remote presenters brought in live.</p></div>
       <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div><div class="display" style="font-size: 28px;">Weddings</div><p>Guests overseas or at home see the vows live, with a private link and a full recording delivered afterwards.</p></div>
-      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 8h10"/></svg></div><div class="display" style="font-size: 28px;">Funerals and memorials</div><p>Quiet, respectful setup that doesn't intrude, password-protected streams and a keepsake recording for the family.</p></div>
       <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V10l8-6 8 6v11"/><path d="M10 21v-6h4v6"/></svg></div><div class="display" style="font-size: 28px;">Churches and community</div><p>Weekly services streamed for you, or a permanent PTZ camera system installed and your volunteers trained to run it.</p></div>
       <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18M3 12h18"/></svg></div><div class="display" style="font-size: 28px;">Sport and school events</div><p>Grand finals, carnivals, graduations and concerts with live scoreboards, replays and commentary audio.</p></div>
       <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l14 9-14 9V3z"/></svg></div><div class="display" style="font-size: 28px;">Launches and gigs</div><p>Product launches, concerts and festivals streamed to several platforms at once, with highlight clips ready to post.</p></div>
@@ -315,7 +319,7 @@
         <label class="field">Event date<input class="input" type="date"></label>
         <label class="field">Venue / suburb<input class="input" placeholder="e.g. Darling Harbour"></label>
       </div>
-      <label class="field">Tell us about the event<textarea class="input" placeholder="Conference, wedding, funeral, sport... how many cameras, which platform?"></textarea></label>
+      <label class="field">Tell us about the event<textarea class="input" placeholder="Conference, wedding, church, sport... how many cameras, which platform?"></textarea></label>
       <button class="btn btn-r" style="border: 0; cursor: pointer; font-family: inherit;">Request a quote</button>
       <div style="font-size: 13px; color: var(--mute);">We reply within [X] business hours.</div>
     </form>
@@ -330,7 +334,7 @@
         <svg viewBox="0 0 216 108" width="64" height="32" fill="none" aria-hidden="true"><g stroke="#FF2E4D" stroke-width="13" stroke-linejoin="round"><rect x="10.5" y="8.5" width="47" height="41" rx="20.5"/><rect x="10.5" y="49.5" width="47" height="50" rx="23.5"/><rect x="84.5" y="8.5" width="47" height="41" rx="20.5"/><rect x="84.5" y="49.5" width="47" height="50" rx="23.5"/><rect x="158.5" y="8.5" width="47" height="41" rx="20.5"/><rect x="158.5" y="49.5" width="47" height="50" rx="23.5"/></g></svg>
         <span class="display" style="font-size: 30px; color: #fff; letter-spacing: .02em;">Streaming</span>
       </div>
-      <p style="margin: 0; font-size: 16px; line-height: 1.5; max-width: 360px;">Live streaming services across Sydney for events, conferences, weddings, funerals, churches and sport.</p>
+      <p style="margin: 0; font-size: 16px; line-height: 1.5; max-width: 360px;">Live streaming services across Sydney for events, conferences, weddings, churches and sport.</p>
     </div>
     <div style="display: flex; flex-direction: column; gap: 12px;">
       <div class="display" style="font-size: 18px; color: var(--live); letter-spacing: .08em;">Contact</div>
