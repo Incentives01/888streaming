@@ -68,7 +68,7 @@
     .logo-slide span { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 26px; text-transform: uppercase; letter-spacing: .04em; color: #fff; }
     .logo-slide:nth-child(2) { animation-delay: 2.5s; } .logo-slide:nth-child(3) { animation-delay: 5s; } .logo-slide:nth-child(4) { animation-delay: 7.5s; }
     @keyframes slide { 0% { opacity: 0; transform: translateX(40px) scale(.9); } 5%,22% { opacity: 1; transform: none; } 27%,100% { opacity: 0; transform: translateX(-40px) scale(.9); } }
-    @media (max-width: 600px) { .logo-slide svg { width: 64px; height: 64px; } .logo-slide span { font-size: 20px; } }
+    @media (max-width: 600px) { .logos { bottom: 30%; } .logo-slide { gap: 8px; } .logo-slide svg { width: 52px; height: 52px; } .logo-slide span { font-size: 16px; } .lower { padding: 6px 10px; } .lower b { font-size: 15px; } .lower span { font-size: 11px; } .mon-foot { font-size: 11px !important; gap: 8px; } .mon-foot .cams { display: none; } }
     /* platforms marquee */
     .marquee { overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #0F0F15; }
     .track { display: flex; gap: 56px; width: max-content; padding: 22px 0 22px 56px; animation: marquee 30s linear infinite; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 24px; text-transform: uppercase; color: #6F6E7E; letter-spacing: .04em; }
@@ -197,9 +197,9 @@
             <span>Keynote · Sydney CBD · 4K</span>
           </div>
         </div>
-        <div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 6px 2px; font-size: 13px; color: var(--mute);">
+        <div class="mon-foot" style="display: flex; justify-content: space-between; align-items: center; padding: 14px 6px 2px; font-size: 13px; color: var(--mute);">
           <span style="display: flex; gap: 10px; align-items: center;"><span class="bars"><i></i><i></i><i></i><i></i></span>Audio OK</span>
-          <span>CAM 1 · CAM 2 · CAM 3</span>
+          <span class="cams">CAM 1 · CAM 2 · CAM 3</span>
           <span style="color: #3BE47A;">● 4G bonded backup</span>
         </div>
       </div>
