@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 216 108'%3E%3Crect width='216' height='108' fill='%230B0B0F'/%3E%3Cg fill='none' stroke='%23FF2E4D' stroke-width='13' stroke-linejoin='round'%3E%3Crect x='10.5' y='8.5' width='47' height='41' rx='20.5'/%3E%3Crect x='10.5' y='49.5' width='47' height='50' rx='23.5'/%3E%3Crect x='84.5' y='8.5' width='47' height='41' rx='20.5'/%3E%3Crect x='84.5' y='49.5' width='47' height='50' rx='23.5'/%3E%3Crect x='158.5' y='8.5' width='47' height='41' rx='20.5'/%3E%3Crect x='158.5' y='49.5' width='47' height='50' rx='23.5'/%3E%3C/g%3E%3C/svg%3E">
+  <title>888streaming · Live streaming services in Sydney</title>
+  <meta name="description" content="888streaming is a Sydney live streaming crew. Multi-camera live streams for events, conferences, weddings, funerals, churches, sport and launches. Fixed quotes, backup internet, broadcast-quality.">
+  <meta property="og:title" content="888streaming · Live streaming services in Sydney">
+  <meta property="og:description" content="Multi-camera live streaming for events, conferences, weddings, funerals and sport across Sydney.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"888streaming","description":"Live streaming services in Sydney: multi-camera event, conference, wedding, funeral, church and sport live streams.","areaServed":{"@type":"City","name":"Sydney"},"address":{"@type":"PostalAddress","addressLocality":"Sydney","addressRegion":"NSW","addressCountry":"AU"}}</script>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap">
+  <style>
+    :root { --ink: #0B0B0F; --panel: #15151C; --line: #262632; --text: #F4F3F8; --mute: #A3A2B0; --live: #FF2E4D; --glow: #7C5CFF; }
+    body { margin: 0; background: var(--ink); color: var(--text); font-family: Barlow, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: var(--text); text-decoration: none; } a:hover { color: var(--live); }
+    .display { font-family: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif; font-weight: 800; text-transform: uppercase; line-height: 0.92; letter-spacing: -0.01em; }
+    .wrap { max-width: 1280px; margin: 0 auto; padding-left: 64px; padding-right: 64px; box-sizing: border-box; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 600; font-size: 17px; white-space: nowrap; box-sizing: border-box; transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s, background .25s, border-color .25s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-r { background: var(--live); color: #fff; } .btn-r:hover { color: #fff; box-shadow: 0 14px 34px -10px rgba(255,46,77,.75); }
+    .btn-o { border: 2px solid rgba(255,255,255,.25); color: #fff; } .btn-o:hover { border-color: #fff; color: #fff; }
+    .eyebrow { font-weight: 600; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--live); display: flex; align-items: center; gap: 12px; }
+    .eyebrow::before { content: ""; width: 28px; height: 4px; background: var(--live); }
+    .h1 { font-size: 112px; margin: 0; }
+    .h2 { font-size: 64px; margin: 0; }
+    .grad { background: linear-gradient(90deg, #fff 0%, #FF8FA0 55%, var(--live) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .lead { margin: 0; font-size: 20px; line-height: 1.5; color: var(--mute); }
+
+    /* nav */
+    .nav-bar { position: sticky; top: 0; z-index: 50; background: rgba(11,11,15,.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,.06); }
+    .nav-links { display: flex; gap: 36px; font-weight: 500; font-size: 16px; }
+    .nav-links a { color: var(--mute); } .nav-links a:hover { color: #fff; }
+    .progress { position: fixed; top: 0; left: 0; height: 3px; width: 100%; background: var(--live); transform: scaleX(0); transform-origin: left; z-index: 60; }
+
+    /* live dot */
+    .rec { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0 12px; border-radius: 6px; background: var(--live); color: #fff; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 16px; letter-spacing: .1em; }
+    .rec i { width: 8px; height: 8px; border-radius: 50%; background: #fff; animation: blink 1.2s infinite; }
+    @keyframes blink { 50% { opacity: .2; } }
+
+    /* hero */
+    .hero { position: relative; overflow: hidden; }
+    .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(800px 500px at 80% 30%, rgba(255,46,77,.22), transparent 60%), radial-gradient(700px 500px at 10% 90%, rgba(124,92,255,.18), transparent 60%); pointer-events: none; }
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; }
+    .monitor { position: relative; border-radius: 18px; background: var(--panel); border: 1px solid var(--line); padding: 14px; box-shadow: 0 60px 120px -40px rgba(0,0,0,.9), 0 0 0 1px rgba(255,46,77,.12); transform: perspective(1400px) rotateY(-8deg) rotateX(3deg); transition: transform .3s ease-out; }
+    .screen { position: relative; aspect-ratio: 16/10; border-radius: 10px; overflow: hidden; background: linear-gradient(135deg, #2A1530, #101024 60%, #1B0E14); }
+    .stage-light { position: absolute; top: -20%; width: 40%; height: 140%; background: linear-gradient(180deg, rgba(255,255,255,.22), transparent 70%); filter: blur(6px); transform-origin: top center; animation: sweep 6s ease-in-out infinite alternate; }
+    .stage-light.l2 { left: 55%; animation-delay: -3s; background: linear-gradient(180deg, rgba(255,46,77,.3), transparent 70%); }
+    @keyframes sweep { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
+    .speaker { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 34%; }
+    .hud { position: absolute; left: 14px; right: 14px; top: 14px; display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-size: 13px; }
+    .viewers { background: rgba(0,0,0,.55); padding: 6px 10px; border-radius: 6px; }
+    .lower { position: absolute; left: 14px; bottom: 14px; background: rgba(11,11,15,.82); border-left: 4px solid var(--live); padding: 8px 14px; border-radius: 4px; }
+    .lower b { font-family: "Barlow Condensed", sans-serif; font-size: 20px; text-transform: uppercase; display: block; }
+    .lower span { font-size: 12px; color: var(--mute); }
+    .chat { position: absolute; right: -28px; bottom: 34px; width: 210px; background: rgba(21,21,28,.92); border: 1px solid var(--line); border-radius: 12px; padding: 12px; font-size: 13px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.8); }
+    .chat p { margin: 0; opacity: 0; transform: translateY(8px); animation: msg .5s forwards; }
+    .chat p b { color: var(--live); }
+    @keyframes msg { to { opacity: 1; transform: none; } }
+    .bars { display: flex; gap: 3px; align-items: flex-end; height: 16px; }
+    .bars i { width: 3px; background: #3BE47A; animation: eq 0.9s infinite ease-in-out; }
+    .bars i:nth-child(2) { animation-delay: -.3s; } .bars i:nth-child(3) { animation-delay: -.6s; } .bars i:nth-child(4) { animation-delay: -.15s; }
+    @keyframes eq { 0%,100% { height: 4px; } 50% { height: 16px; } }
+
+    /* platforms marquee */
+    .marquee { overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #0F0F15; }
+    .track { display: flex; gap: 56px; width: max-content; padding: 22px 0 22px 56px; animation: marquee 30s linear infinite; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 24px; text-transform: uppercase; color: #6F6E7E; letter-spacing: .04em; }
+    .track span::after { content: "●"; color: var(--live); font-size: 12px; margin-left: 56px; vertical-align: middle; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    /* sections */
+    .section { padding-top: 120px; padding-bottom: 120px; }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
+    .card { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 30px; display: flex; flex-direction: column; gap: 14px; overflow: hidden; transition: transform .4s cubic-bezier(.2,.7,.2,1), border-color .4s; }
+    .card::before { content: ""; position: absolute; inset: -1px; background: radial-gradient(400px 200px at var(--mx,50%) 0%, rgba(255,46,77,.18), transparent 70%); opacity: 0; transition: opacity .4s; pointer-events: none; }
+    .card:hover { transform: translateY(-6px); border-color: rgba(255,46,77,.5); } .card:hover::before { opacity: 1; }
+    .card .ic { width: 48px; height: 48px; border-radius: 12px; background: rgba(255,46,77,.12); display: grid; place-items: center; }
+    .card p { margin: 0; font-size: 16px; line-height: 1.55; color: var(--mute); }
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 20px; }
+    .stat { border-top: 2px solid var(--line); padding-top: 20px; }
+    .stat .num { font-size: 72px; color: #fff; }
+    .stat .num em { font-style: normal; color: var(--live); }
+    .stat p { margin: 8px 0 0; color: var(--mute); font-size: 16px; }
+    .steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 20px; counter-reset: s; }
+    .step { background: linear-gradient(180deg, var(--panel), transparent); border: 1px solid var(--line); border-radius: 16px; padding: 28px; }
+    .step .display { font-size: 20px; color: var(--live); letter-spacing: .08em; }
+    .step h3 { margin: 14px 0 10px; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 28px; text-transform: uppercase; line-height: 1; }
+    .step p { margin: 0; color: var(--mute); line-height: 1.55; }
+    .pricing { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; align-items: stretch; }
+    .plan { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 34px; display: flex; flex-direction: column; gap: 18px; }
+    .plan.hot { background: linear-gradient(180deg, #2A0F18, var(--panel)); border-color: var(--live); box-shadow: 0 40px 80px -40px rgba(255,46,77,.6); }
+    .plan .price { font-size: 56px; } .plan .price small { font-family: Barlow, sans-serif; font-size: 16px; font-weight: 500; color: var(--mute); text-transform: none; }
+    .plan ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; color: var(--mute); flex: 1; }
+    .plan li::before { content: "✓"; color: var(--live); font-weight: 700; margin-right: 10px; }
+    .quote-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+    .form { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 36px; display: flex; flex-direction: column; gap: 18px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .field { display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600; }
+    .input { height: 52px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--ink); padding: 0 14px; color: var(--text); font: 400 16px Barlow, sans-serif; box-sizing: border-box; width: 100%; transition: border-color .2s, box-shadow .2s; }
+    .input:focus { outline: none; border-color: var(--live); box-shadow: 0 0 0 3px rgba(255,46,77,.25); }
+    textarea.input { height: 120px; padding-top: 14px; resize: vertical; }
+    .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 48px; }
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+    .reveal.in { opacity: 1; transform: none; }
+    .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .1em; margin-bottom: -.1em; }
+    .w > span { display: inline-block; transform: translateY(115%); animation: rise 1s cubic-bezier(.2,.7,.1,1) forwards; animation-delay: calc(var(--i) * 70ms + 150ms); }
+    @keyframes rise { to { transform: none; } }
+    .fade-up { opacity: 0; transform: translateY(18px); animation: fadeup .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes fadeup { to { opacity: 1; transform: none; } }
+
+    @media (max-width: 960px) {
+      .hero-grid, .quote-grid { grid-template-columns: 1fr; }
+      .cards, .pricing { grid-template-columns: 1fr 1fr; }
+      .steps, .stats { grid-template-columns: 1fr 1fr; }
+      .chat { right: 8px; }
+    }
+    @media (max-width: 600px) {
+      .wrap { padding-left: 20px; padding-right: 20px; }
+      .nav-links, .nav-cta { display: none; }
+      .h1 { font-size: 60px; } .h2 { font-size: 44px; }
+      .cards, .pricing, .steps, .stats, .form-row, .foot-grid { grid-template-columns: 1fr; }
+      .section { padding-top: 72px; padding-bottom: 72px; }
+      .hero-cta { flex-direction: column; align-items: stretch !important; }
+      .monitor { transform: none; }
+      .chat { display: none; }
+      .stat .num { font-size: 56px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .fade-up { opacity: 1; transform: none; animation: none; transition: none; }
+      .w > span { transform: none; animation: none; }
+      .track, .stage-light, .rec i, .bars i, .chat p { animation: none; opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<!-- NAV -->
+<div class="nav-bar">
+  <div class="wrap" style="height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 32px;">
+    <a href="#" style="display: flex; align-items: center; gap: 12px;" aria-label="888streaming home">
+      <svg viewBox="0 0 216 108" width="64" height="32" fill="none" aria-hidden="true">
+        <g stroke="#FF2E4D" stroke-width="13" stroke-linejoin="round">
+          <rect x="10.5" y="8.5" width="47" height="41" rx="20.5"/><rect x="10.5" y="49.5" width="47" height="50" rx="23.5"/>
+          <rect x="84.5" y="8.5" width="47" height="41" rx="20.5"/><rect x="84.5" y="49.5" width="47" height="50" rx="23.5"/>
+          <rect x="158.5" y="8.5" width="47" height="41" rx="20.5"/><rect x="158.5" y="49.5" width="47" height="50" rx="23.5"/>
+        </g>
+      </svg>
+      <span class="display" style="font-size: 30px; color: #fff; letter-spacing: .02em;">Streaming</span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#pricing">Packages</a>
+      <a href="#quote">Contact</a>
+    </div>
+    <a class="btn btn-r nav-cta" href="#quote" style="height: 48px; padding: 0 22px; font-size: 16px;">Book a stream</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid" style="padding-top: 96px; padding-bottom: 110px;">
+    <div style="display: flex; flex-direction: column; gap: 30px; position: relative; z-index: 2;">
+      <div class="eyebrow fade-up">Live streaming services · Sydney</div>
+      <h1 class="display h1" aria-label="Your event. Live. Everywhere."><span class="w" style="--i:0"><span>Your</span></span> <span class="w" style="--i:1"><span>event.</span></span> <span class="w" style="--i:2"><span class="grad">Live.</span></span> <span class="w" style="--i:3"><span>Everywhere.</span></span></h1>
+      <p class="lead fade-up" style="max-width: 540px; animation-delay: .7s;">888streaming is a Sydney live streaming crew. Multi-camera, broadcast-quality streams for conferences, weddings, funerals, churches, sport and launches. Sent to YouTube, Facebook, Zoom or your own private link, with backup internet so the stream stays up.</p>
+      <div class="hero-cta fade-up" style="display: flex; gap: 14px; align-items: center; animation-delay: .9s;">
+        <a class="btn btn-r" href="#quote"><span class="rec" style="height: 20px; padding: 0 6px; font-size: 12px; background: rgba(255,255,255,.2);"><i></i>LIVE</span>Get a fixed quote</a>
+        <a class="btn btn-o" href="#">Call [YOUR PHONE]</a>
+      </div>
+    </div>
+
+    <div class="fade-up" style="animation-delay: .4s; position: relative;">
+      <div class="monitor" id="tilt">
+        <div class="screen">
+          <div class="stage-light" style="left: 10%;"></div>
+          <div class="stage-light l2"></div>
+          <svg class="speaker" viewBox="0 0 200 220" aria-hidden="true">
+            <rect x="40" y="150" width="120" height="70" rx="6" fill="#0B0B0F"/>
+            <rect x="92" y="120" width="5" height="40" fill="#333"/>
+            <circle cx="100" cy="62" r="26" fill="#1B1B24"/>
+            <path d="M52 150 C52 108 72 94 100 94 C128 94 148 108 148 150 Z" fill="#1B1B24"/>
+          </svg>
+          <div class="hud">
+            <span class="rec"><i></i>LIVE</span>
+            <span class="viewers" id="viewers">👁 1,284 watching</span>
+          </div>
+          <div class="lower">
+            <b>Annual Leaders Summit</b>
+            <span>Keynote · Sydney CBD · 4K</span>
+          </div>
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 6px 2px; font-size: 13px; color: var(--mute);">
+          <span style="display: flex; gap: 10px; align-items: center;"><span class="bars"><i></i><i></i><i></i><i></i></span>Audio OK</span>
+          <span>CAM 1 · CAM 2 · CAM 3</span>
+          <span style="color: #3BE47A;">● 4G bonded backup</span>
+        </div>
+      </div>
+      <div class="chat" aria-hidden="true">
+        <p style="animation-delay: 1.4s;"><b>Mia</b> watching from London 🇬🇧</p>
+        <p style="animation-delay: 2.2s;"><b>Tom</b> sound is crystal clear</p>
+        <p style="animation-delay: 3s;"><b>Grandma Jo</b> so glad we can see 💕</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLATFORMS -->
+<div class="marquee" aria-label="Platforms we stream to">
+  <div class="track">
+    <span>YouTube Live</span><span>Facebook Live</span><span>Zoom</span><span>Microsoft Teams</span><span>Vimeo</span><span>LinkedIn Live</span><span>Twitch</span><span>Private link</span>
+    <span>YouTube Live</span><span>Facebook Live</span><span>Zoom</span><span>Microsoft Teams</span><span>Vimeo</span><span>LinkedIn Live</span><span>Twitch</span><span>Private link</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap section" style="display: flex; flex-direction: column; gap: 48px;">
+    <div class="reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 760px;">
+      <div class="eyebrow">What we stream</div>
+      <h2 class="display h2">Live streams for every kind of Sydney event</h2>
+      <p class="lead">One crew, multiple cameras, clean audio and a producer watching the stream the whole time, so you can focus on the room.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg></div><div class="display" style="font-size: 28px;">Conferences and corporate</div><p>Keynotes, AGMs, town halls and hybrid events with slides, lower thirds and remote presenters brought in live.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div><div class="display" style="font-size: 28px;">Weddings</div><p>Guests overseas or at home see the vows live, with a private link and a full recording delivered afterwards.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 8h10"/></svg></div><div class="display" style="font-size: 28px;">Funerals and memorials</div><p>Quiet, respectful setup that doesn't intrude, password-protected streams and a keepsake recording for the family.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V10l8-6 8 6v11"/><path d="M10 21v-6h4v6"/></svg></div><div class="display" style="font-size: 28px;">Churches and community</div><p>Weekly services streamed for you, or a permanent PTZ camera system installed and your volunteers trained to run it.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18M3 12h18"/></svg></div><div class="display" style="font-size: 28px;">Sport and school events</div><p>Grand finals, carnivals, graduations and concerts with live scoreboards, replays and commentary audio.</p></div>
+      <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FF2E4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l14 9-14 9V3z"/></svg></div><div class="display" style="font-size: 28px;">Launches and gigs</div><p>Product launches, concerts and festivals streamed to several platforms at once, with highlight clips ready to post.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section style="background: #0F0F15; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+  <div class="wrap" style="padding-top: 80px; padding-bottom: 80px;">
+    <div class="stats">
+      <div class="stat reveal"><div class="display num">4<em>K</em></div><p>Multi-camera capture, streamed in up to 1080p60</p></div>
+      <div class="stat reveal"><div class="display num">2<em>×</em></div><p>Internet paths: venue line plus bonded 4G/5G backup</p></div>
+      <div class="stat reveal"><div class="display num">[X]<em>+</em></div><p>Events streamed across Sydney</p></div>
+      <div class="stat reveal"><div class="display num">24<em>h</em></div><p>Full recording delivered within a day</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap section" style="display: flex; flex-direction: column; gap: 48px;">
+    <div class="reveal" style="display: flex; flex-direction: column; gap: 16px;">
+      <div class="eyebrow">How it works</div>
+      <h2 class="display h2">From booking to going live</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="display">01</div><h3>Fixed quote</h3><p>Tell us the venue, date and audience. You get one fixed price, no hourly surprises.</p></div>
+      <div class="step reveal"><div class="display">02</div><h3>Venue check</h3><p>We test the venue's internet, plan camera angles and connect to the sound desk.</p></div>
+      <div class="step reveal"><div class="display">03</div><h3>Go live</h3><p>We arrive early, run a private test stream, then produce the event live with a producer watching.</p></div>
+      <div class="step reveal"><div class="display">04</div><h3>Recording</h3><p>The full edited recording and highlight clips are delivered within 24 hours.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" style="background: #0F0F15; border-top: 1px solid var(--line);">
+  <div class="wrap section" style="display: flex; flex-direction: column; gap: 48px;">
+    <div class="reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 760px;">
+      <div class="eyebrow">Packages</div>
+      <h2 class="display h2">Pick a package. Fixed price.</h2>
+      <p class="lead">Every package includes setup, test stream, private or public link and the full recording.</p>
+    </div>
+    <div class="pricing">
+      <div class="plan reveal">
+        <div class="display" style="font-size: 30px;">Essential</div>
+        <div class="display price">$[PRICE] <small>from</small></div>
+        <ul><li>1 camera, up to 2 hours</li><li>Lapel or desk audio</li><li>One platform or private link</li><li>Recording within 24 hours</li></ul>
+        <a class="btn btn-o" href="#quote">Choose Essential</a>
+      </div>
+      <div class="plan hot reveal">
+        <div style="display: flex; justify-content: space-between; align-items: center;"><div class="display" style="font-size: 30px;">Professional</div><span class="rec" style="font-size: 13px; height: 26px;">Most booked</span></div>
+        <div class="display price">$[PRICE] <small>from</small></div>
+        <ul><li>3 cameras with live switching</li><li>Sound desk feed, slides and lower thirds</li><li>Stream to up to 3 platforms at once</li><li>Bonded 4G/5G backup internet</li><li>Edited recording and highlight clips</li></ul>
+        <a class="btn btn-r" href="#quote">Choose Professional</a>
+      </div>
+      <div class="plan reveal">
+        <div class="display" style="font-size: 30px;">Broadcast</div>
+        <div class="display price">Custom</div>
+        <ul><li>4+ cameras, full-day or multi-day</li><li>Remote guests and hybrid audience Q&amp;A</li><li>Replays, graphics and sponsor branding</li><li>Dedicated producer and crew</li></ul>
+        <a class="btn btn-o" href="#quote">Talk to us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section id="quote" style="position: relative; overflow: hidden;">
+  <div style="position: absolute; inset: 0; background: radial-gradient(700px 400px at 20% 50%, rgba(255,46,77,.18), transparent 60%); pointer-events: none;"></div>
+  <div class="wrap section quote-grid" style="position: relative;">
+    <div class="reveal" style="display: flex; flex-direction: column; gap: 24px;">
+      <div class="eyebrow">Book a stream</div>
+      <h2 class="display h2">Tell us about your event. We'll quote it today.</h2>
+      <p class="lead" style="max-width: 480px;">Date, venue and a rough idea of the audience is all we need. We cover Sydney CBD, the Eastern Suburbs, North Shore, Inner West, Western Sydney and beyond.</p>
+      <div style="display: flex; flex-direction: column; gap: 10px; font-size: 18px; font-weight: 600;">
+        <span>[YOUR PHONE]</span>
+        <span>[EMAIL]</span>
+      </div>
+    </div>
+    <form class="form reveal" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks, we\'ll be in touch';">
+      <div class="form-row">
+        <label class="field">Name<input class="input" placeholder="Your name"></label>
+        <label class="field">Phone<input class="input" placeholder="Best number"></label>
+      </div>
+      <div class="form-row">
+        <label class="field">Event date<input class="input" type="date"></label>
+        <label class="field">Venue / suburb<input class="input" placeholder="e.g. Darling Harbour"></label>
+      </div>
+      <label class="field">Tell us about the event<textarea class="input" placeholder="Conference, wedding, funeral, sport... how many cameras, which platform?"></textarea></label>
+      <button class="btn btn-r" style="border: 0; cursor: pointer; font-family: inherit;">Request a quote</button>
+      <div style="font-size: 13px; color: var(--mute);">We reply within [X] business hours.</div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #08080B; border-top: 1px solid var(--line); color: var(--mute);">
+  <div class="wrap foot-grid" style="padding-top: 72px; padding-bottom: 48px;">
+    <div style="display: flex; flex-direction: column; gap: 20px;">
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <svg viewBox="0 0 216 108" width="64" height="32" fill="none" aria-hidden="true"><g stroke="#FF2E4D" stroke-width="13" stroke-linejoin="round"><rect x="10.5" y="8.5" width="47" height="41" rx="20.5"/><rect x="10.5" y="49.5" width="47" height="50" rx="23.5"/><rect x="84.5" y="8.5" width="47" height="41" rx="20.5"/><rect x="84.5" y="49.5" width="47" height="50" rx="23.5"/><rect x="158.5" y="8.5" width="47" height="41" rx="20.5"/><rect x="158.5" y="49.5" width="47" height="50" rx="23.5"/></g></svg>
+        <span class="display" style="font-size: 30px; color: #fff; letter-spacing: .02em;">Streaming</span>
+      </div>
+      <p style="margin: 0; font-size: 16px; line-height: 1.5; max-width: 360px;">Live streaming services across Sydney for events, conferences, weddings, funerals, churches and sport.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px;">
+      <div class="display" style="font-size: 18px; color: var(--live); letter-spacing: .08em;">Contact</div>
+      <span>[YOUR PHONE]</span><span>[EMAIL]</span><span>Sydney, NSW</span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px;">
+      <div class="display" style="font-size: 18px; color: var(--live); letter-spacing: .08em;">Availability</div>
+      <span>7 days, including nights</span><span>Same-week bookings when free</span>
+    </div>
+  </div>
+  <div class="wrap" style="padding-top: 24px; padding-bottom: 32px; border-top: 1px solid var(--line); font-size: 13px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
+    <span>© 2026 888streaming · [ABN]</span>
+    <span>Your event. Live. Everywhere.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var bar = document.getElementById('progress');
+  function onScroll() { var h = document.documentElement, m = h.scrollHeight - h.clientHeight; bar.style.transform = 'scaleX(' + (m > 0 ? Math.min(1, h.scrollTop / m) : 0) + ')'; }
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (!e.isIntersecting) return; var el = e.target, sib = Array.prototype.filter.call(el.parentNode.children, function (c) { return c.classList.contains('reveal'); }); el.style.transitionDelay = (sib.indexOf(el) * 90) + 'ms'; el.classList.add('in'); io.unobserve(el); }); }, { threshold: .15 });
+    els.forEach(function (el) { io.observe(el); });
+  } else els.forEach(function (el) { el.classList.add('in'); });
+  // live viewer counter
+  var v = document.getElementById('viewers'), n = 1284;
+  if (!reduce) setInterval(function () { n += Math.round(Math.random() * 9 - 2); v.textContent = '👁 ' + n.toLocaleString() + ' watching'; }, 1500);
+  // card spotlight
+  document.querySelectorAll('.card').forEach(function (c) { c.addEventListener('mousemove', function (e) { var r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); }); });
+  // monitor tilt
+  var hero = document.getElementById('hero'), t = document.getElementById('tilt');
+  if (!reduce && matchMedia('(hover: hover) and (min-width: 601px)').matches) {
+    hero.addEventListener('mousemove', function (e) { var r = hero.getBoundingClientRect(), px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5; t.style.transform = 'perspective(1400px) rotateY(' + (-8 + px * 10) + 'deg) rotateX(' + (3 - py * 8) + 'deg)'; });
+    hero.addEventListener('mouseleave', function () { t.style.transform = ''; });
+  }
+})();
+</script>
+</body>
+</html>
